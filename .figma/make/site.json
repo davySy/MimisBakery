@@ -1,0 +1,11 @@
+{
+  "title": "Mimi’s Bakery | Small-Batch Bakes in Seattle",
+  "description": "Explore Mimi’s Bakery in Seattle and customize an order for birthday and specialty cakes, cream puffs, cookies, and fresh bread.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

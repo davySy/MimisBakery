@@ -1,0 +1,165 @@
+<svg aria-hidden="true" class="absolute h-0 w-0 overflow-hidden" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="wheat" viewBox="0 0 36 44">
+    <g fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 40c8-8 12-18 14-30m-3 12C13 22 11 16 12 12c6 2 9 6 8 10Zm-4 8c-7-1-10-5-9-10 6 2 9 5 9 10Zm6-15c-4-5-3-9 1-13 3 4 3 9-1 13Zm-2 9c2-6 7-9 12-8-1 5-6 8-12 8Zm-4 8c3-5 8-6 13-4-3 4-7 5-13 4Z"/>
+    </g>
+  </symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Zm4 2V6a3 3 0 0 1 6 0v4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="cake" viewBox="0 0 24 24"><path d="M3 21h18m-16 0v-8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v8M5 15c2 2 4 2 7 0 3 2 5 2 7 0m-7-4V8m0-6s-3 4 0 4 0-4 0-4Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="puff" viewBox="0 0 24 24"><path d="M6 19h12c2 0 3-2 3-4 0-2-1-4-3-4-.6-3-3-5-6-5s-5.4 2-6 5c-2 0-3 2-3 4s1 4 3 4Zm-2-4h16m-11-4h.01m5-1h.01" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="bread" viewBox="0 0 24 24"><path d="M5 19c-3 0-3-3-2-5 2-5 7-8 13-9 5-1 7 3 5 6-2 5-9 9-16 8Zm2-9 2 3m2-6 2 3m2-4 2 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 1c0 7-4 11-11 11 7 0 11 4 11 11 0-7 4-11 11-11C16 12 12 8 12 1Z" fill="currentColor"/></symbol>
+</svg>
+
+<div class="bg-moss px-4 py-2.5 text-center text-sm font-medium tracking-[.09em] text-paper">
+  <span class="inline-flex items-center gap-2.5"><svg class="size-3" aria-hidden="true"><use href="#spark"/></svg> Small-batch baking in Seattle, WA <svg class="size-3" aria-hidden="true"><use href="#spark"/></svg></span>
+</div>
+<header class="border-b border-line">
+  <div class="mx-auto flex max-w-[1280px] flex-wrap items-center justify-between gap-x-4 px-5 py-3 sm:px-8 lg:px-12">
+    <a href="#home" class="inline-flex min-h-12 items-center gap-2.5 text-ink" aria-label="Mimi’s Bakery home">
+      <svg class="h-10 w-8 text-leaf" aria-hidden="true"><use href="#wheat"/></svg>
+      <span class="font-serif text-[27px] font-semibold leading-tight tracking-[-.045em] sm:text-[32px]">Mimi’s Bakery<span class="text-leaf">.</span></span>
+    </a>
+    <nav class="order-3 flex w-full items-center justify-center gap-5 pt-2 sm:order-none sm:w-auto sm:gap-4 sm:pt-0 md:gap-8" aria-label="Main navigation">
+      <a href="#home" class="inline-flex min-h-11 items-center px-1 text-sm font-semibold hover:text-leaf hover:underline hover:underline-offset-4" [attr.aria-current]="page() === 'home' ? 'page' : null">Home</a>
+      <a href="#menu" class="inline-flex min-h-11 items-center px-1 text-sm font-semibold hover:text-leaf hover:underline hover:underline-offset-4">The Menu</a>
+      <a href="#story" class="inline-flex min-h-11 items-center px-1 text-sm font-semibold hover:text-leaf hover:underline hover:underline-offset-4">Our Story</a>
+    </nav>
+    <a href="#order" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-leaf px-3.5 text-sm font-bold text-moss transition-colors hover:bg-moss hover:text-paper sm:px-5" [attr.aria-current]="page() === 'order' ? 'page' : null">
+      <svg class="size-[17px]" aria-hidden="true"><use href="#bag"/></svg> Order Online
+    </a>
+  </div>
+</header>
+
+<main>
+  @if (page() === 'home') {
+    <section class="mx-auto grid max-w-[1280px] items-center gap-10 px-5 pt-14 pb-13 sm:px-8 md:grid-cols-[1.06fr_1fr] md:pt-12 md:pb-15 lg:gap-16 lg:px-12 lg:pt-14 lg:pb-17">
+      <div class="md:pb-3">
+        <p class="mb-5 flex items-center gap-3 text-sm font-bold tracking-[.19em] text-leaf uppercase"><span class="h-px w-7 bg-leaf"></span> Your Seattle neighborhood bakery</p>
+        <h1 id="page-title" tabindex="-1" class="font-serif text-[clamp(3.15rem,8.3vw,5.5rem)] leading-[.99] font-medium tracking-[-.068em] md:text-[clamp(3.3rem,6.2vw,5.6rem)]">A little sweetness<br class="hidden min-[420px]:block"> <em class="font-normal text-leaf">goes a long way.</em></h1>
+        <p class="mt-7 max-w-[420px] text-base leading-[1.75] text-earth sm:text-lg">From pandan chiffon to pillowy milk bread, we bake small batches of the things we love, right here in Seattle.</p>
+        <div class="mt-8 flex flex-wrap items-center gap-x-7 gap-y-3">
+          <a href="#order" class="inline-flex min-h-13 items-center gap-4 rounded-full bg-moss px-6 text-sm font-bold text-paper transition-colors hover:bg-ink">Start an Order <svg class="size-5" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="#menu" class="inline-flex min-h-11 items-center text-sm font-bold text-ink underline decoration-leaf/55 underline-offset-[6px] hover:text-leaf">Explore the Menu</a>
+        </div>
+      </div>
+      <figure class="relative mx-auto w-full max-w-[510px] md:justify-self-center">
+        <div class="relative overflow-hidden rounded-t-[48%_41%] rounded-b-[5px] bg-wheat">
+          @if (!failed().includes('pandan')) {
+            <img [src]="pandan" (error)="markFailed('pandan')" alt="Pandan chiffon cake with pale green layers and tiny white flowers" class="aspect-[1/1.035] w-full object-cover object-[center_54%]" width="1024" height="1280" fetchpriority="high">
+          } @else {
+            <div class="grid aspect-[1/1.035] place-content-center text-center text-leaf"><svg class="mx-auto mb-3 size-14" aria-hidden="true"><use href="#cake"/></svg> Pandan chiffon cake</div>
+          }
+        </div>
+        <div aria-hidden="true" class="absolute right-1 bottom-5 grid size-[98px] rotate-12 place-items-center rounded-full bg-[#e9daba] p-[5px] text-moss shadow-md sm:-right-4 sm:bottom-6 sm:size-[116px]">
+          <svg viewBox="0 0 110 110" class="size-full rounded-full border border-moss">
+            <defs><path id="stamp-top" d="M16 55a39 39 0 0 1 78 0"/><path id="stamp-bottom" d="M13 58a42 37 0 0 0 84 0"/></defs>
+            <text fill="currentColor" font-size="13" font-weight="700" letter-spacing="1.5"><textPath href="#stamp-top" startOffset="50%" text-anchor="middle">BAKED WITH</textPath></text>
+            <use href="#wheat" x="38" y="32" width="34" height="40"/>
+            <text fill="currentColor" font-size="13" font-weight="700" letter-spacing="2"><textPath href="#stamp-bottom" startOffset="50%" text-anchor="middle">LOVE</textPath></text>
+          </svg>
+        </div>
+        <figcaption class="absolute bottom-3 left-3 rounded-full bg-paper px-3 py-1.5 text-sm font-semibold text-ink sm:bottom-4 sm:left-4">The pandan chiffon</figcaption>
+      </figure>
+    </section>
+
+    <section id="menu" tabindex="-1" aria-labelledby="menu-title" class="scroll-mt-6 border-y border-line bg-wheat px-5 pt-12 pb-14 sm:px-8 lg:px-12">
+      <div class="mx-auto max-w-[1184px]">
+        <div class="mx-auto mb-8 max-w-xl text-center">
+          <p class="mb-2 inline-flex items-center gap-3 text-sm font-bold tracking-[.18em] text-leaf uppercase"><svg class="size-3" aria-hidden="true"><use href="#spark"/></svg> From Mimi’s Oven <svg class="size-3" aria-hidden="true"><use href="#spark"/></svg></p>
+          <h2 id="menu-title" class="font-serif text-[clamp(2.5rem,5vw,3.5rem)] leading-[1.1] font-medium tracking-[-.055em]">Something for every craving</h2>
+          <p class="mt-4 text-base text-earth">For big celebrations, slow mornings, and everything in between.</p>
+        </div>
+        <div class="grid gap-5 md:grid-cols-3">
+          @for (item of featured; track item.id) {
+            <article class="overflow-hidden rounded-t-[36px] rounded-b-lg border border-line bg-paper">
+              @if (!failed().includes(item.id)) {
+                <img [src]="item.image" [alt]="item.alt" (error)="markFailed(item.id)" class="aspect-[1.58] w-full object-cover object-center" width="640" height="640" loading="lazy">
+              } @else {
+                <div class="grid aspect-[1.58] place-items-center bg-line text-leaf">{{ item.name }}</div>
+              }
+              <div class="p-5">
+                <h3 class="font-serif text-2xl font-medium">{{ item.name }}</h3>
+                <p class="mt-2 text-base leading-relaxed text-earth">{{ item.description }}</p>
+                <a [href]="'#order/' + item.id" class="mt-2 inline-flex min-h-11 items-center gap-2 text-sm font-bold text-moss hover:underline" [attr.aria-label]="'Order ' + item.name">Order now <svg class="size-4" aria-hidden="true"><use href="#arrow"/></svg></a>
+              </div>
+            </article>
+          }
+        </div>
+        <div class="mt-8 text-center"><a href="#order" class="inline-flex min-h-12 items-center gap-3 rounded-full border border-leaf px-6 text-sm font-bold text-moss hover:bg-moss hover:text-paper">See the Full Menu <svg class="size-4" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+      </div>
+    </section>
+
+    <section id="story" tabindex="-1" class="mx-auto max-w-2xl scroll-mt-6 px-5 py-16 text-center sm:px-8">
+      <svg class="mx-auto mb-4 h-12 w-10 text-leaf" aria-hidden="true"><use href="#wheat"/></svg>
+      <p class="mb-2 text-sm font-bold tracking-[.18em] text-leaf uppercase">Our Story</p>
+      <h2 class="font-serif text-4xl font-medium tracking-[-.05em]">A little bakery with a soft spot for Seattle</h2>
+      <p class="mt-5 text-base leading-relaxed text-earth">Mimi’s is all about familiar comforts and the flavors we grew up with. Think airy pandan cake, buttery cookies, and fresh milk bread worth tearing into while it’s still warm.</p>
+    </section>
+  } @else {
+    <section class="mx-auto max-w-[1200px] px-5 pt-6 pb-16 sm:px-8 lg:px-12">
+      <a href="#home" class="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-moss hover:underline"><svg class="size-4 rotate-180" aria-hidden="true"><use href="#arrow"/></svg> Back to home</a>
+      <div class="mx-auto mt-3 mb-9 max-w-2xl text-center">
+        <p class="mb-3 inline-flex items-center gap-2 text-sm font-bold tracking-[.18em] text-leaf uppercase"><svg class="size-3" aria-hidden="true"><use href="#spark"/></svg> From Mimi’s Oven <svg class="size-3" aria-hidden="true"><use href="#spark"/></svg></p>
+        <h1 id="page-title" tabindex="-1" class="font-serif text-[clamp(2.8rem,7vw,4.6rem)] leading-tight font-medium tracking-[-.06em]">Build your <em class="text-leaf">bakery order.</em></h1>
+        <p class="mt-3 text-base text-earth">Choose your favorites below. You can mix and match across the menu.</p>
+      </div>
+      <div class="grid items-start gap-6 lg:grid-cols-[1.55fr_1fr]">
+        <div class="grid gap-3" aria-label="Bakery menu">
+          @for (category of categories; track category.id) {
+            <section [id]="'category-' + category.id" tabindex="-1" [attr.aria-labelledby]="'heading-' + category.id" class="scroll-mt-5 rounded-2xl border border-line bg-[#fffaf2] p-4 sm:p-5">
+              <div class="mb-3 flex items-center gap-3">
+                <span class="grid size-11 shrink-0 place-items-center rounded-full bg-wheat text-leaf"><svg class="size-[23px]" aria-hidden="true"><use [attr.href]="'#' + category.icon"/></svg></span>
+                <div><h2 [id]="'heading-' + category.id" class="font-serif text-[23px] leading-tight font-semibold">{{ category.name }}</h2><p class="text-sm text-earth">{{ category.detail }}</p></div>
+              </div>
+              <div class="grid grid-cols-[minmax(0,1fr)_auto] gap-2 sm:gap-3">
+                <label class="sr-only" [attr.for]="'select-' + category.id">Choose {{ category.name.toLowerCase() }}</label>
+                <select [id]="'select-' + category.id" [value]="choices()[category.id] || ''" (change)="choose(category.id, $any($event.target).value)" class="min-h-11 w-full rounded-lg border border-[#a99a83] bg-paper px-2 text-sm text-ink sm:px-3">
+                  <option value="">Select an option</option>
+                  @for (item of category.items; track item.id) {
+                    <option [value]="item.id">{{ item.name }} · {{ money(item.price) }}</option>
+                  }
+                </select>
+                <button type="button" [disabled]="!choices()[category.id]" [attr.aria-label]="'Add selected ' + category.name.toLowerCase()" (click)="add(category.id)" class="min-h-11 rounded-lg bg-moss px-4 text-sm font-bold text-paper hover:bg-ink disabled:bg-wheat disabled:text-earth">Add +</button>
+              </div>
+            </section>
+          }
+        </div>
+        <aside class="rounded-2xl border border-line bg-wheat p-5 sm:p-6 lg:sticky lg:top-6" aria-labelledby="summary-title">
+          <div class="mb-5 flex items-center gap-3 text-moss">
+            <svg class="size-6" aria-hidden="true"><use href="#bag"/></svg>
+            <h2 id="summary-title" tabindex="-1" class="font-serif text-[28px] font-medium tracking-[-.04em] text-ink">Your Order</h2>
+          </div>
+          <p class="sr-only" role="status">{{ notice() }}</p>
+          @if (lines().length) {
+            <ul class="divide-y divide-line">
+              @for (line of lines(); track line.id) {
+                <li class="flex items-center justify-between gap-2 py-2 text-sm">
+                  <div><p class="font-bold">{{ line.name }}</p><p class="text-earth">{{ line.quantity }} × {{ money(line.price) }}</p></div>
+                  <button type="button" class="min-h-11 min-w-11 shrink-0 rounded-full border border-line bg-paper text-lg text-moss hover:border-leaf" (click)="remove(line.id)" [attr.aria-label]="'Remove one ' + line.name">−</button>
+                </li>
+              }
+            </ul>
+          } @else {
+            <p class="rounded-lg border border-dashed border-[#ab9a7e] px-3 py-5 text-center text-sm text-earth">Your basket is empty. Add a bake to get started.</p>
+          }
+          <div class="mt-5 flex justify-between gap-3 border-t border-line pt-4 text-base font-bold"><span>Estimated total</span><span>{{ money(total()) }}</span></div>
+          <button type="button" [disabled]="!lines().length" (click)="review()" class="mt-5 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-moss px-4 text-sm font-bold text-paper hover:bg-ink disabled:bg-line disabled:text-earth">Review Order <svg class="size-4" aria-hidden="true"><use href="#arrow"/></svg></button>
+          @if (reviewed()) {
+            <div id="review-note" tabindex="-1" class="mt-4 rounded-lg border border-leaf bg-paper p-4 text-sm leading-relaxed text-ink"><p class="font-bold">Your order preview is ready.</p><p>Nothing was sent to the bakery and no payment was taken.</p></div>
+          } @else {
+            <p class="mt-3 text-center text-sm leading-relaxed text-earth">Demo only. Orders aren’t sent or saved.</p>
+          }
+        </aside>
+      </div>
+    </section>
+  }
+</main>
+
+<footer class="bg-moss px-5 py-7 text-paper sm:px-8 lg:px-12">
+  <div class="mx-auto flex max-w-[1184px] flex-wrap items-center justify-between gap-x-6 gap-y-2">
+    <a href="#home" class="inline-flex min-h-11 items-center gap-2 font-serif text-xl font-medium"><svg class="h-8 w-6" aria-hidden="true"><use href="#wheat"/></svg> Mimi’s Bakery</a>
+    <p class="text-sm">Seattle, Washington <span aria-hidden="true">·</span> © {{ year }} Mimi’s Bakery</p>
+  </div>
+</footer>
